@@ -45,6 +45,11 @@ created while learning the fundamentals of AI and Python.
 Built a foundation in AI concepts and Python programming
 through notes and hands-on coding practice.
 
+## Learning Notes
+
+[Python Learning Notes – Google Docs](https://docs.google.com/document/d/1P43gKTP_BC-rHKaplOtcBfLhW3NAyqrQZ60pIpuPskk/edit?tab=t.0#heading=h.mxqeio3ti55b)
+
+
 ---
 
 **Thank you for visiting my repository!**
